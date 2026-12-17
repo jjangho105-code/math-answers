@@ -1,0 +1,59 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="robots" content="noindex">
+<title>거듭제곱과 거듭제곱근 · 거듭제곱근의 뜻 더 풀기</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+  onload="renderMathInElement(document.body,{delimiters:[{left:'\\[',right:'\\]',display:true},{left:'\\(',right:'\\)',display:false}],throwOnError:false});"></script>
+<style>
+  :root { --bg:#fbfaf9; --surface:#ffffff; --fg:#1b1a1a; --muted:#6b6464; --line:#e6e0de; --accent:#c8102e; --accent-soft:#fbeef0;
+    --font-ui:"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif; }
+  @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --bg:#151313; --surface:#1f1c1c; --fg:#efeaea; --muted:#a59d9d; --line:#353030; --accent:#ff6b7f; --accent-soft:#3a1f24; color-scheme:dark; } }
+  :root[data-theme="dark"] { --bg:#151313; --surface:#1f1c1c; --fg:#efeaea; --muted:#a59d9d; --line:#353030; --accent:#ff6b7f; --accent-soft:#3a1f24; color-scheme:dark; }
+  * { box-sizing:border-box; } html, body { margin:0; }
+  body { background:var(--bg); color:var(--fg); font-family:var(--font-ui); font-size:16px; line-height:1.75; word-break:keep-all; }
+  .wrap { max-width:640px; margin:0 auto; padding-left:max(16px, env(safe-area-inset-left,0px)); padding-right:max(16px, env(safe-area-inset-right,0px)); padding-block:20px 48px; display:flex; flex-direction:column; gap:18px; }
+  .back { font-size:14px; color:var(--muted); text-decoration:none; } .back:hover { color:var(--accent); }
+  header { display:flex; flex-direction:column; gap:4px; border-bottom:2px solid var(--fg); padding-bottom:14px; }
+  .eyebrow { font-size:13px; font-weight:700; color:var(--muted); letter-spacing:0.04em; }
+  h1 { margin:0; font-size:24px; font-weight:900; letter-spacing:-0.02em; text-wrap:balance; } h1 span { color:var(--accent); }
+  .sub { font-size:14px; color:var(--muted); }
+  nav { display:grid; grid-template-columns:1fr 1fr; gap:8px; }
+  nav a { display:flex; flex-direction:column; align-items:center; text-decoration:none; color:var(--fg); border:1.5px solid var(--line); border-radius:10px; padding:8px 6px; background:var(--surface); }
+  nav a b { font-size:16px; } nav a small { font-size:12px; color:var(--muted); }
+  section { display:flex; flex-direction:column; gap:10px; scroll-margin-top:16px; }
+  section h2 { margin:6px 0 2px; font-size:18px; font-weight:800; }
+  .q { background:var(--surface); border:1px solid var(--line); border-radius:12px; padding:14px 16px; display:flex; flex-direction:column; gap:10px; min-width:0; }
+  .qhead { display:flex; align-items:center; gap:10px; }
+  .no { flex:0 0 auto; width:28px; height:28px; border-radius:50%; border:1.5px solid var(--fg); display:flex; align-items:center; justify-content:center; font-weight:800; font-size:14px; }
+  .qtag { font-size:13px; color:var(--muted); }
+  .val { font-size:20px; font-weight:800; color:var(--accent); }
+  .body { min-width:0; overflow-x:auto; } .body p { margin:0 0 6px; }
+  .disp { text-align:center; margin:6px 0; overflow-x:auto; }
+  details { border-top:1px dashed var(--line); padding-top:8px; }
+  summary { cursor:pointer; display:inline-flex; align-items:center; gap:6px; font-size:14px; font-weight:700; color:var(--accent); border:1.5px solid var(--accent); border-radius:999px; padding:4px 14px; list-style:none; }
+  summary::-webkit-details-marker { display:none; }
+  details[open] summary { color:var(--muted); border-color:var(--line); }
+  summary:focus-visible, .back:focus-visible, nav a:focus-visible, .more:focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
+  .ans { margin-top:8px; font-size:20px; font-weight:800; color:var(--accent); }
+  .lv { display:inline-block; margin-left:4px; font-size:12px; font-weight:800; color:var(--fg); border:1.2px solid var(--fg); border-radius:4px; padding:0 6px; letter-spacing:0; }
+  .formula { border:1.5px solid var(--accent); border-radius:12px; padding:12px 16px; display:flex; flex-direction:column; gap:6px; min-width:0; }
+  .formula .fl { font-size:13px; font-weight:800; color:var(--accent); } .formula .fx { font-size:16px; overflow-x:auto; }
+  footer { font-size:13px; color:var(--muted); text-align:center; }
+  .katex { font-size:1.05em; }
+  .more { align-self:flex-end; font-size:14px; font-weight:700; color:var(--accent); text-decoration:none; border:1.5px solid var(--accent); border-radius:999px; padding:3px 12px; }
+</style></head><body><main class="wrap">
+<a class="back" href="./#setA">← 정답 페이지로 돌아가기</a>
+<header><div class="eyebrow">거듭제곱과 거듭제곱근 · 기본 1번 유형 더 풀기 <span class="lv">기본</span></div><h1>거듭제곱근의 뜻</h1>
+<div class="sub">비슷한 문제 4개입니다. 끝까지 풀고 나서 정답 보기를 눌러 확인하세요.</div></header>
+<div class="q"><div class="qhead"><div class="no">1</div></div><div class="body"><p>\(-27\)의 세제곱근 중 실수인 것을 구하시오.</p></div>
+<details><summary>정답 보기</summary><div class="ans">\(-3\)</div></details></div>
+<div class="q"><div class="qhead"><div class="no">2</div></div><div class="body"><p>\(81\)의 네제곱근 중 실수인 것을 모두 구하시오.</p></div>
+<details><summary>정답 보기</summary><div class="ans">\(3,\ -3\)</div></details></div>
+<div class="q"><div class="qhead"><div class="no">3</div></div><div class="body"><p>\(-16\)의 네제곱근 중 실수인 것의 개수를 구하시오.</p></div>
+<details><summary>정답 보기</summary><div class="ans">\(0\)개</div></details></div>
+<div class="q"><div class="qhead"><div class="no">4</div></div><div class="body"><p>\(64\)의 여섯제곱근 중 실수인 것을 모두 구하시오.</p></div>
+<details><summary>정답 보기</summary><div class="ans">\(2,\ -2\)</div></details></div>
+<div class="formula"><div class="fl">이 유형의 핵심 공식</div><div class="fx">\(n\)이 홀수이면 실수인 \(n\)제곱근은 \(\sqrt[n]{a}\) 하나, \(n\)이 짝수이면 \(a>0\)일 때 \(\pm\sqrt[n]{a}\), \(a=0\)일 때 \(0\), \(a<0\)일 때 없다.</div></div>
+<footer>호호수학 · 대수</footer>
+</main></body></html>
